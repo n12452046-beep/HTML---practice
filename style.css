@@ -37,7 +37,7 @@ header {
 
         & a {
             text-decoration: none;
-            color: #0d6176;
+            color: #052e38;
             line-height: 28px;
         }
     }
@@ -181,7 +181,7 @@ header {
 
 .img-card {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
     direction: rtl;
     align-items: center;
     gap: 275px;
